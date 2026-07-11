@@ -21,7 +21,7 @@ namespace DannieDouble
         }
         public static bool Prefix(FiringIncident fi, ref bool __result)
         {
-            if (Find.Storyteller?.def != DefsOf.DD_DannieDouble || fi.def.hidden || fi.def.Worker.CanFireNow(fi.parms) is false || fi.def.questScriptDef != null || fi.def.category == IncidentCategoryDefOf.GiveQuest) return true;
+            if (Find.Storyteller?.def != DefsOf.DD_DannieDouble || fi.def.hidden || fi.def.questScriptDef != null || fi.def.category == IncidentCategoryDefOf.GiveQuest) return true;
             if (State.executingEvents.Contains(fi))
             {
                 State.executingEvents.Remove(fi);
