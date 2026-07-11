@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <DD_SettingsTitle>Dannie's Mojo Meter</DD_SettingsTitle>
+  <DD_ResetToDefault>Reset to default</DD_ResetToDefault>
+  <DD_HowMuchMojo>How much mojo do you want Dannie to exude? This determines how many events you get at once.</DD_HowMuchMojo>
+  <DD_Mojo2>Double mojo</DD_Mojo2>
+  <DD_Mojo3>Triple mojo</DD_Mojo3>
+  <DD_Mojo4>Quadruple mojo</DD_Mojo4>
+  <DD_Mojo5>Quintuple mojo (Crazy mojo)</DD_Mojo5>
+  <DD_Mojo6>Sextuple mojo (Playa mojo)</DD_Mojo6>
+  <DD_Mojo7>Septuple mojo (Extreme mojo)</DD_Mojo7>
+  <DD_Mojo8>Octuple mojo (Unforgettable mojo)</DD_Mojo8>
+  <DD_Mojo9>Nonuple mojo (Chart-topping mojo)</DD_Mojo9>
+  <DD_Mojo10>Decuple mojo (Maximum mojo)</DD_Mojo10>
+  <DD_WhichEvents>Which events should Dannie flex his mojo on?</DD_WhichEvents>
+  <DD_BadEvents>Bad events</DD_BadEvents>
+  <DD_OtherEvents>Other events</DD_OtherEvents>
+  <DD_SameEventRepeated>Should they be the same event repeated?</DD_SameEventRepeated>
+  <DD_DuplicateEvent>Duplicate the event</DD_DuplicateEvent>
+  <DD_EngagingNarrative>Should Dannie try to match your events to an engaging narrative?</DD_EngagingNarrative>
+  <DD_DisableRandom>Disable random-style events</DD_DisableRandom>
+</LanguageData>
