@@ -3,7 +3,12 @@
   <StorytellerDef ParentName="BaseStoryteller">
     <defName>DD_DannieDouble</defName>
     <label>Dannie Double</label>
-    <description>todo.</description>
+			<modExtensions>
+				<li Class="ProgressionStorytellers.StorytellerExtension" MayRequire="ferny.ProgressionStorytellers">
+					<category>Chaotic</category>
+				</li>
+			</modExtensions>
+    <description>Dannie was once a notorious gameshow host, infamous for his charms. After the fall of TV, he became desperate to claw his way back into the entertainment industry. Twice the spectacle, twice the cash!\n\nDannie makes any fired event instantly occur an additional time, multiplied by how much mojo you allot him.</description>
     <portraitLarge>DannieDouble/Dannie</portraitLarge>
     <portraitTiny>DannieDouble/DannieTiny</portraitTiny>
     <listOrder>50</listOrder>
