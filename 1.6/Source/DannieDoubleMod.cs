@@ -11,7 +11,7 @@ namespace DannieDouble
         public DannieDoubleMod(ModContentPack pack) : base(pack)
         {
             settings = GetSettings<DannieDoubleSettings>();
-            new Harmony("ferny.DannieDouble").PatchAll();
+            new Harmony("ferny.DannieDouble").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override void DoSettingsWindowContents(Rect inRect)
